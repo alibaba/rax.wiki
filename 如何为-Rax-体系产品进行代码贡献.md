@@ -76,4 +76,4 @@ Rax 体系主要分为三层：
 - [多端 API](https://github.com/raxjs/universal-api)
 - [icejs 研发框架](https://github.com/alibaba/ice)
 - [build scripts](https://github.com/ice-lab/build-scripts)
-- [组件工程](https://github.com/ice-lab/iceworks-cli)
+- [组件工程](https://github.com/ice-lab/iceworks-cli/tree/master/packages/build-plugin-component)
