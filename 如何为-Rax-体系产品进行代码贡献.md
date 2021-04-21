@@ -69,11 +69,11 @@ Rax 体系主要分为三层：
 
 ## Rax 体系仓库列表
 
-- github.com/alibaba/rax
-- github.com/raxjs/rax-app
-- github.com/raxjs/miniapp
-- github.com/raxjs/rax-components
-- github.com/raxjs/universal-api
-- github.com/alibaba/ice
-- github.com/ice-lab/build-scripts
-- github.com/ice-lab/iceworks-cli
+- [Rax Core](https://github.com/alibaba/rax)
+- [Rax App 研发框架](https://github.com/raxjs/rax-app)
+- [Rax 小程序](https://github.com/raxjs/miniapp)
+- [多端基础组件](https://github.com/raxjs/rax-components)
+- [多端 API](https://github.com/raxjs/universal-api)
+- [icejs 研发框架](https://github.com/alibaba/ice)
+- [build scripts](https://github.com/ice-lab/build-scripts)
+- [组件工程](https://github.com/ice-lab/iceworks-cli)
