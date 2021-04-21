@@ -66,3 +66,14 @@ Rax 体系主要分为三层：
 ### 代码修改的要求
 
 所有的代码修改**必须**通过仓库的 `lint` 规则；功能性的代码修改，**必须**通过仓库的单元测试，新增的能力**必须**添加对应的测试用例。
+
+## Rax 体系仓库列表
+
+- github.com/alibaba/rax
+- github.com/raxjs/rax-app
+- github.com/raxjs/miniapp
+- github.com/raxjs/rax-components
+- github.com/raxjs/universal-api
+- github.com/alibaba/ice
+- github.com/ice-lab/build-scripts
+- github.com/ice-lab/iceworks-cli
